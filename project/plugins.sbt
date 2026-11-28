@@ -3,3 +3,5 @@ addSbtPlugin("org.xerial.sbt"   % "sbt-sonatype" % "3.12.2")
 addSbtPlugin("com.github.sbt"   % "sbt-pgp"      % "2.3.2")
 addSbtPlugin("org.scalameta"    % "sbt-scalafmt" % "2.6.2")
 addSbtPlugin("ch.epfl.scala"    % "sbt-scalafix" % "0.14.9")
+addSbtPlugin("net.reactivecore" % "sbt-scivolo" % "0.3.0")
+

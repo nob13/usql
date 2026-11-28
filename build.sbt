@@ -54,6 +54,7 @@ ThisBuild / semanticdbVersion := scalafixSemanticdb.revision
 val scalaTestVersion = "3.2.20"
 
 lazy val root = (project in file("."))
+  .enablePlugins(ScivoloPlugin)
   .settings(
     name := "usql",
     libraryDependencies ++= Seq(
